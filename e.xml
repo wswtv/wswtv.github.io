@@ -4560,6 +4560,42 @@
 	<programme channel="KFTV1" start="20261219232000 +0800" stop="20261219235900 +0800">
 		<title lang="zh">午夜剧场</title>
 	</programme>
+	<channel id="LSTIME电影台">
+		<display-name lang="zh">LSTIME电影台</display-name>
+	</channel>
+	<programme channel="LSTIME电影台" start="20261219015000 +0800" stop="20261219034000 +0800">
+		<title lang="zh">滿清十大酷刑</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219034000 +0800" stop="20261219052500 +0800">
+		<title lang="zh">我們倆</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219052500 +0800" stop="20261219073000 +0800">
+		<title lang="zh">古惑女之決戰江湖</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219073000 +0800" stop="20261219093500 +0800">
+		<title lang="zh">超級學校霸王</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219093500 +0800" stop="20261219115000 +0800">
+		<title lang="zh">彎道鬼情人（雙語）</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219115000 +0800" stop="20261219140500 +0800">
+		<title lang="zh">雙子神偷</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219140500 +0800" stop="20261219162500 +0800">
+		<title lang="zh">三人賊世界（雙語）</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219162500 +0800" stop="20261219183500 +0800">
+		<title lang="zh">神龍賭聖之旗開得勝</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219183500 +0800" stop="20261219210000 +0800">
+		<title lang="zh">神探蒲松齡</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219210000 +0800" stop="20261219234000 +0800">
+		<title lang="zh">全面進化</title>
+	</programme>
+	<programme channel="LSTIME电影台" start="20261219234000 +0800" stop="20261219235900 +0800">
+		<title lang="zh">洩密者們（雙語）</title>
+	</programme>
 	<channel id="QHTV1">
 		<display-name lang="zh">QHTV1</display-name>
 	</channel>
@@ -13230,68 +13266,203 @@
 	<programme channel="卫生健康" start="20261219232000 +0800" stop="20261219235900 +0800">
 		<title lang="zh">职场健康课-2025-15</title>
 	</programme>
+	<channel id="厦门一套">
+		<display-name lang="zh">厦门一套</display-name>
+	</channel>
+	<programme channel="厦门一套" start="20261219000000 +0800" stop="20261219005000 +0800">
+		<title lang="zh">红线13-15</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219005000 +0800" stop="20261219063000 +0800">
+		<title lang="zh">厦视直播室（重）</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219063000 +0800" stop="20261219070000 +0800">
+		<title lang="zh">厦视新闻（重）</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219070000 +0800" stop="20261219070500 +0800">
+		<title lang="zh">国歌</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219070500 +0800" stop="20261219080000 +0800">
+		<title lang="zh">斗阵来看戏（重）</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219080000 +0800" stop="20261219084500 +0800">
+		<title lang="zh">纪录之光</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219084500 +0800" stop="20261219120000 +0800">
+		<title lang="zh">电视剧场</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219120000 +0800" stop="20261219123000 +0800">
+		<title lang="zh">午间新闻广场</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219123000 +0800" stop="20261219130000 +0800">
+		<title lang="zh">TV透(重)</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219130000 +0800" stop="20261219130500 +0800">
+		<title lang="zh">气象环境新闻</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219130500 +0800" stop="20261219132500 +0800">
+		<title lang="zh">视点（重）</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219132500 +0800" stop="20261219150000 +0800">
+		<title lang="zh">电视剧场</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219150000 +0800" stop="20261219164500 +0800">
+		<title lang="zh">超人气影院</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219164500 +0800" stop="20261219183000 +0800">
+		<title lang="zh">小海豚动漫剧场</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219183000 +0800" stop="20261219190000 +0800">
+		<title lang="zh">厦视新闻</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219190000 +0800" stop="20261219193500 +0800">
+		<title lang="zh">新闻联播</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219193500 +0800" stop="20261219200500 +0800">
+		<title lang="zh">福建新闻联播</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219200500 +0800" stop="20261219201000 +0800">
+		<title lang="zh">气象环境新闻</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219201000 +0800" stop="20261219202000 +0800">
+		<title lang="zh">海洋环境预报</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219202000 +0800" stop="20261219220500 +0800">
+		<title lang="zh">我的山河我的血26-27</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219220500 +0800" stop="20261219221500 +0800">
+		<title lang="zh">出行气象站</title>
+	</programme>
+	<programme channel="厦门一套" start="20261219221500 +0800" stop="20261219235900 +0800">
+		<title lang="zh">红线16-18</title>
+	</programme>
+	<channel id="厦门二套">
+		<display-name lang="zh">厦门二套</display-name>
+	</channel>
+	<programme channel="厦门二套" start="20261219000000 +0800" stop="20261219063000 +0800">
+		<title lang="zh">厦视新闻（重）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219063000 +0800" stop="20261219071000 +0800">
+		<title lang="zh">名医大讲堂（重）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219071000 +0800" stop="20261219081000 +0800">
+		<title lang="zh">厦视直播室（重）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219081000 +0800" stop="20261219084000 +0800">
+		<title lang="zh">TV透（重）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219084000 +0800" stop="20261219090000 +0800">
+		<title lang="zh">视点（重）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219090000 +0800" stop="20261219104000 +0800">
+		<title lang="zh">电视剧场</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219104000 +0800" stop="20261219111000 +0800">
+		<title lang="zh">纪录之光</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219111000 +0800" stop="20261219120000 +0800">
+		<title lang="zh">两岸秘密档案</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219120000 +0800" stop="20261219123000 +0800">
+		<title lang="zh">午间新闻广场</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219123000 +0800" stop="20261219130000 +0800">
+		<title lang="zh">名医大讲堂（重）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219130000 +0800" stop="20261219163000 +0800">
+		<title lang="zh">电视剧场</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219163000 +0800" stop="20261219185500 +0800">
+		<title lang="zh">纪录之光</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219185500 +0800" stop="20261219193500 +0800">
+		<title lang="zh">厝边青草药（首）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219193500 +0800" stop="20261219203000 +0800">
+		<title lang="zh">厦视直播室</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219203000 +0800" stop="20261219210000 +0800">
+		<title lang="zh">玲听两岸</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219210000 +0800" stop="20261219213500 +0800">
+		<title lang="zh">特区新闻广场</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219213500 +0800" stop="20261219220000 +0800">
+		<title lang="zh">鹭见文明（首）</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219220000 +0800" stop="20261219234000 +0800">
+		<title lang="zh">电视剧场</title>
+	</programme>
+	<programme channel="厦门二套" start="20261219234000 +0800" stop="20261219235900 +0800">
+		<title lang="zh">厦视新闻（重）</title>
+	</programme>
 	<channel id="厦门卫视">
 		<display-name lang="zh">厦门卫视</display-name>
 	</channel>
-	<programme channel="厦门卫视" start="20261219010000 +0800" stop="20261219013000 +0800">
-		<title lang="zh">印象中国(闽)</title>
+	<programme channel="厦门卫视" start="20261219000000 +0800" stop="20261219010000 +0800">
+		<title lang="zh">再爱我一次（闽）32-33</title>
 	</programme>
-	<programme channel="厦门卫视" start="20261219013000 +0800" stop="20261219022500 +0800">
-		<title lang="zh">新闻斗阵讲(重)</title>
+	<programme channel="厦门卫视" start="20261219010000 +0800" stop="20261219013000 +0800">
+		<title lang="zh">印象中国（闽）</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261219013000 +0800" stop="20261219015500 +0800">
+		<title lang="zh">新闻斗阵讲（重）</title>
+	</programme>
+	<programme channel="厦门卫视" start="20261219015500 +0800" stop="20261219022500 +0800">
+		<title lang="zh">斗阵来讲古（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219022500 +0800" stop="20261219031500 +0800">
-		<title lang="zh">斗阵来看戏(重)</title>
+		<title lang="zh">斗阵来看戏（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219031500 +0800" stop="20261219044500 +0800">
-		<title lang="zh">我的继父是偶像(闽)31-32</title>
+		<title lang="zh">我的继父是偶像（闽）31-32</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219044500 +0800" stop="20261219051500 +0800">
-		<title lang="zh">印象中国(闽)</title>
+		<title lang="zh">印象中国（闽）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219051500 +0800" stop="20261219054500 +0800">
-		<title lang="zh">斗阵来讲古(重)</title>
+		<title lang="zh">斗阵来讲古（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219054500 +0800" stop="20261219061000 +0800">
-		<title lang="zh">新闻斗阵讲(重)</title>
+		<title lang="zh">新闻斗阵讲（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219061000 +0800" stop="20261219070000 +0800">
-		<title lang="zh">斗阵来看戏(重)</title>
+		<title lang="zh">斗阵来看戏（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219070000 +0800" stop="20261219070500 +0800">
 		<title lang="zh">国歌</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219070500 +0800" stop="20261219073500 +0800">
-		<title lang="zh">两岸新新闻(重)</title>
+		<title lang="zh">两岸新新闻（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219073500 +0800" stop="20261219081000 +0800">
-		<title lang="zh">两岸直航(重)</title>
+		<title lang="zh">两岸直航（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219081000 +0800" stop="20261219084000 +0800">
-		<title lang="zh">新闻斗阵讲(重)</title>
+		<title lang="zh">新闻斗阵讲（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219084000 +0800" stop="20261219092000 +0800">
-		<title lang="zh">斗阵来讲古(重)</title>
+		<title lang="zh">斗阵来讲古（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219092000 +0800" stop="20261219120000 +0800">
-		<title lang="zh">一粒红尘(闽)31-33</title>
+		<title lang="zh">一粒红尘（闽）31-33</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219120000 +0800" stop="20261219130000 +0800">
-		<title lang="zh">斗阵来看戏(首)</title>
+		<title lang="zh">斗阵来看戏（首）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219130000 +0800" stop="20261219144500 +0800">
-		<title lang="zh">小别离(闽)38-39</title>
+		<title lang="zh">小别离（闽）38-39</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219144500 +0800" stop="20261219170000 +0800">
-		<title lang="zh">独立纵队 29-31</title>
+		<title lang="zh">独立纵队29-31</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219170000 +0800" stop="20261219173500 +0800">
-		<title lang="zh">早餐中国第五季 19-20</title>
+		<title lang="zh">早餐中国第五季19-20</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219173500 +0800" stop="20261219180000 +0800">
-		<title lang="zh">小海豚(周日版)</title>
+		<title lang="zh">小海豚（周日版）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219180000 +0800" stop="20261219183000 +0800">
-		<title lang="zh">闽南通(首)</title>
+		<title lang="zh">闽南通（首）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219183000 +0800" stop="20261219190000 +0800">
 		<title lang="zh">厦视新闻</title>
@@ -13300,19 +13471,94 @@
 		<title lang="zh">新闻联播</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219193500 +0800" stop="20261219211500 +0800">
-		<title lang="zh">梦中的那片海 38 父辈的荣耀 1</title>
+		<title lang="zh">梦中的那片海38；父辈的荣耀1</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219211500 +0800" stop="20261219213000 +0800">
-		<title lang="zh">早餐中国第五季 19-20</title>
+		<title lang="zh">早餐中国第五季19-20</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219213000 +0800" stop="20261219220000 +0800">
-		<title lang="zh">两岸新新闻(首)</title>
+		<title lang="zh">两岸新新闻（首）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219220000 +0800" stop="20261219223500 +0800">
-		<title lang="zh">厝边青草药(重)</title>
+		<title lang="zh">厝边青草药（重）</title>
 	</programme>
 	<programme channel="厦门卫视" start="20261219223500 +0800" stop="20261219235900 +0800">
-		<title lang="zh">再爱我一次(闽)34-35</title>
+		<title lang="zh">再爱我一次（闽）34-35</title>
+	</programme>
+	<channel id="厦门移动">
+		<display-name lang="zh">厦门移动</display-name>
+	</channel>
+	<programme channel="厦门移动" start="20261219000000 +0800" stop="20261219010000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219010000 +0800" stop="20261219020000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219020000 +0800" stop="20261219030000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219030000 +0800" stop="20261219040000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219040000 +0800" stop="20261219050000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219050000 +0800" stop="20261219060000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219060000 +0800" stop="20261219070000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219070000 +0800" stop="20261219080000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219080000 +0800" stop="20261219090000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219090000 +0800" stop="20261219100000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219100000 +0800" stop="20261219110000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219110000 +0800" stop="20261219120000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219120000 +0800" stop="20261219130000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219130000 +0800" stop="20261219140000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219140000 +0800" stop="20261219150000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219150000 +0800" stop="20261219160000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219160000 +0800" stop="20261219170000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219170000 +0800" stop="20261219180000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219180000 +0800" stop="20261219190000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219190000 +0800" stop="20261219200000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219200000 +0800" stop="20261219210000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219210000 +0800" stop="20261219220000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219220000 +0800" stop="20261219230000 +0800">
+		<title lang="zh">精彩节目</title>
+	</programme>
+	<programme channel="厦门移动" start="20261219230000 +0800" stop="20261219235900 +0800">
+		<title lang="zh">精彩节目</title>
 	</programme>
 	<channel id="厦门综合">
 		<display-name lang="zh">厦门综合</display-name>
@@ -15222,6 +15468,15 @@
 	<programme channel="咪咕综合体育" start="20261219010000 +0800" stop="20261219031000 +0800">
 		<title lang="zh">UFC格斗之夜上海站 主赛</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261219031500 +0800" stop="20261219054500 +0800">
+		<title lang="zh">足球世界-26/27赛季 德甲 第14轮 拜仁慕尼黑-云达不莱梅 直播</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219054500 +0800" stop="20261219055000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261219055000 +0800" stop="20261219073000 +0800">
+		<title lang="zh">中超来噜-2026赛季中超 第9轮 上海申花-成都蓉城</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -15230,6 +15485,24 @@
 	</programme>
 	<programme channel="咪咕足球" start="20261219001000 +0800" stop="20261219024500 +0800">
 		<title lang="zh">一杆定音-2026斯诺克冠中冠 半决赛 肖恩b7墨菲-凯伦b7威尔逊</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219025000 +0800" stop="20261219034500 +0800">
+		<title lang="zh">谁羽争锋-2026BWF北极羽毛球公开赛 女双决赛 陈樊淑湉/罗徐敏-许尹鏸/林芝昀</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219035000 +0800" stop="20261219035500 +0800">
+		<title lang="zh">中国榜样-张之臻-三十岁还未到极限</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219040500 +0800" stop="20261219045500 +0800">
+		<title lang="zh">谁羽争锋-2026BWF中国香港羽毛球公开赛 女单半决赛 王祉怡-宫崎友花</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219050000 +0800" stop="20261219054000 +0800">
+		<title lang="zh">谁羽争锋-2026BWF中国香港羽毛球公开赛 女单决赛 王祉怡-李美妙</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219054000 +0800" stop="20261219055000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕足球" start="20261219055000 +0800" stop="20261219081000 +0800">
+		<title lang="zh">网球世界-2026WTA年终总决赛 女单小组赛 高芙-佩古拉</title>
 	</programme>
 	<channel id="四大名著剧场">
 		<display-name lang="zh">四大名著剧场</display-name>
@@ -20285,6 +20558,117 @@
 	</programme>
 	<programme channel="崇左综合" start="20261219232400 +0800" stop="20261219235900 +0800">
 		<title lang="zh">午夜剧场</title>
+	</programme>
+	<channel id="常州新闻">
+		<display-name lang="zh">常州新闻</display-name>
+	</channel>
+	<programme channel="常州新闻" start="20261219060000 +0800" stop="20261219063000 +0800">
+		<title lang="zh">奇趣大自然</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219063000 +0800" stop="20261219070000 +0800">
+		<title lang="zh">传奇</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219070000 +0800" stop="20261219070100 +0800">
+		<title lang="zh">国歌</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219070100 +0800" stop="20261219073200 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219073200 +0800" stop="20261219081000 +0800">
+		<title lang="zh">人文中国</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219081000 +0800" stop="20261219090000 +0800">
+		<title lang="zh">冷暖人间20分</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219090000 +0800" stop="20261219093000 +0800">
+		<title lang="zh">生活369</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219093000 +0800" stop="20261219103000 +0800">
+		<title lang="zh">社会写真</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219103000 +0800" stop="20261219111500 +0800">
+		<title lang="zh">养生堂</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219111500 +0800" stop="20261219113500 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219113500 +0800" stop="20261219114500 +0800">
+		<title lang="zh">联播常州</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219114500 +0800" stop="20261219120000 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219120000 +0800" stop="20261219123000 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219123000 +0800" stop="20261219125000 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219125000 +0800" stop="20261219133000 +0800">
+		<title lang="zh">世界多美丽</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219133000 +0800" stop="20261219145000 +0800">
+		<title lang="zh">活力剧场1</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219145000 +0800" stop="20261219160000 +0800">
+		<title lang="zh">活力剧场2</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219160000 +0800" stop="20261219161000 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219161000 +0800" stop="20261219163000 +0800">
+		<title lang="zh">动画片</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219163000 +0800" stop="20261219164000 +0800">
+		<title lang="zh">联播常州</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219164000 +0800" stop="20261219171000 +0800">
+		<title lang="zh">我是大医生</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219171000 +0800" stop="20261219172300 +0800">
+		<title lang="zh">广告专题</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219172300 +0800" stop="20261219172400 +0800">
+		<title lang="zh">节目预告</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219172400 +0800" stop="20261219180000 +0800">
+		<title lang="zh">奇趣大自然</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219180000 +0800" stop="20261219183000 +0800">
+		<title lang="zh">人文中国</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219183000 +0800" stop="20261219190000 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219190000 +0800" stop="20261219193300 +0800">
+		<title lang="zh">转播央视新闻联播</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219193300 +0800" stop="20261219194000 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219194000 +0800" stop="20261219203000 +0800">
+		<title lang="zh">黄金剧场(1)</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219203000 +0800" stop="20261219212000 +0800">
+		<title lang="zh">黄金剧场(2)</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219212000 +0800" stop="20261219215000 +0800">
+		<title lang="zh">常州新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219215000 +0800" stop="20261219220000 +0800">
+		<title lang="zh">常州高新区新闻</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219220000 +0800" stop="20261219221500 +0800">
+		<title lang="zh">联播常州</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219221500 +0800" stop="20261219223000 +0800">
+		<title lang="zh">常州金融观察</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219223000 +0800" stop="20261219231500 +0800">
+		<title lang="zh">社会写真</title>
+	</programme>
+	<programme channel="常州新闻" start="20261219231500 +0800" stop="20261219060000 +0800">
+		<title lang="zh">结束</title>
 	</programme>
 	<channel id="平顶山1新闻综合">
 		<display-name lang="zh">平顶山1新闻综合</display-name>
@@ -35670,6 +36054,111 @@
 	<programme channel="翡翠台" start="20261219053500 +0800" stop="20261219060000 +0800">
 		<title lang="zh">香港遊樂團[粵]</title>
 	</programme>
+	<programme channel="翡翠台" start="20261219060000 +0800" stop="20261219074500 +0800">
+		<title lang="zh">香港早晨[粵] 及 環球新聞檔案[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219074500 +0800" stop="20261219090000 +0800">
+		<title lang="zh">香港早晨[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219090000 +0800" stop="20261219100000 +0800">
+		<title lang="zh">大師級大觀園[粵/英]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219100000 +0800" stop="20261219103000 +0800">
+		<title lang="zh">打死不離父子兵[粵/英]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219103000 +0800" stop="20261219113000 +0800">
+		<title lang="zh">部落探秘[粵/普]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219113000 +0800" stop="20261219120000 +0800">
+		<title lang="zh">如果這樣生活[粵] 及 潮流生活誌之時尚頭條[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219120000 +0800" stop="20261219120500 +0800">
+		<title lang="zh">中國人壽(海外)呈獻 :傳承跨世代[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219120500 +0800" stop="20261219123000 +0800">
+		<title lang="zh">兄弟姊妹去旅行[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219123000 +0800" stop="20261219130000 +0800">
+		<title lang="zh">周六聊Teen谷[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219130000 +0800" stop="20261219131500 +0800">
+		<title lang="zh">午間新聞[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219131500 +0800" stop="20261219132000 +0800">
+		<title lang="zh">警聲百二秒 IV[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219132000 +0800" stop="20261219142000 +0800">
+		<title lang="zh">福祿壽訓練學院[粵] 及 AIA Vitality 健康程式特約：健康一分鐘[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219142000 +0800" stop="20261219152000 +0800">
+		<title lang="zh">芷珊約您[粵] 及 澳門寫意深度遊[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219152000 +0800" stop="20261219155500 +0800">
+		<title lang="zh">地球大神秘[粵][PG]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219155500 +0800" stop="20261219160000 +0800">
+		<title lang="zh">勁歌推介[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219160000 +0800" stop="20261219163000 +0800">
+		<title lang="zh">星光魔法[粵/日]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219163000 +0800" stop="20261219170000 +0800">
+		<title lang="zh">Hands Up[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219170000 +0800" stop="20261219173000 +0800">
+		<title lang="zh">動物超能力[粵/英]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219173000 +0800" stop="20261219180000 +0800">
+		<title lang="zh">安妮的童話[粵/日]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219180000 +0800" stop="20261219182500 +0800">
+		<title lang="zh">冀味兒[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219182500 +0800" stop="20261219183000 +0800">
+		<title lang="zh">潮流生活誌之時尚頭條[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219183000 +0800" stop="20261219185500 +0800">
+		<title lang="zh">六點半新聞報道[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219185500 +0800" stop="20261219190000 +0800">
+		<title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219190000 +0800" stop="20261219193000 +0800">
+		<title lang="zh">新聞透視[粵] 及 澳門寫意深度遊[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219193000 +0800" stop="20261219193500 +0800">
+		<title lang="zh">好嘢港多啲[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219193500 +0800" stop="20261219200000 +0800">
+		<title lang="zh">東張西望[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219200000 +0800" stop="20261219203000 +0800">
+		<title lang="zh">大同之路[粵/普]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219203000 +0800" stop="20261219210000 +0800">
+		<title lang="zh">港協暨奧委會呈獻： 攜手並進75載[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219210000 +0800" stop="20261219213000 +0800">
+		<title lang="zh">「雄」才論香港[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219213000 +0800" stop="20261219221500 +0800">
+		<title lang="zh">伯樂音樂學院20週年呈獻：J Music[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219221500 +0800" stop="20261219224500 +0800">
+		<title lang="zh">山海夏味[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219224500 +0800" stop="20261219231500 +0800">
+		<title lang="zh">香港賽馬會特約：J Sport[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219231500 +0800" stop="20261219233000 +0800">
+		<title lang="zh">晚間新聞[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219233000 +0800" stop="20261219233500 +0800">
+		<title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵] 及 潮流生活誌之時尚頭條[粵]</title>
+	</programme>
+	<programme channel="翡翠台" start="20261219233500 +0800" stop="20261219235900 +0800">
+		<title lang="zh">太陽星辰#1[粵][PG]</title>
+	</programme>
 	<channel id="肇庆新闻">
 		<display-name lang="zh">肇庆新闻</display-name>
 	</channel>
@@ -44691,6 +45180,636 @@
 	<programme channel="随州综合" start="20261219233000 +0800" stop="20261219235900 +0800">
 		<title lang="zh">环球电影精选</title>
 	</programme>
+	<channel id="青岛tv1">
+		<display-name lang="zh">青岛TV1</display-name>
+	</channel>
+	<programme channel="青岛tv1" start="20261219000000 +0800" stop="20261219043000 +0800">
+		<title lang="zh">东北抗日联军36</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219043000 +0800" stop="20261219044600 +0800">
+		<title lang="zh">文创之岛</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219044600 +0800" stop="20261219050900 +0800">
+		<title lang="zh">今日+健康</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219050900 +0800" stop="20261219053900 +0800">
+		<title lang="zh">中国城市报道</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219053900 +0800" stop="20261219054000 +0800">
+		<title lang="zh">青岛海洋预报</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219054000 +0800" stop="20261219062400 +0800">
+		<title lang="zh">今日＋</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219062400 +0800" stop="20261219063900 +0800">
+		<title lang="zh">文创之岛</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219063900 +0800" stop="20261219071500 +0800">
+		<title lang="zh">今日+健康</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219071500 +0800" stop="20261219074100 +0800">
+		<title lang="zh">中国城市报道</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219074100 +0800" stop="20261219080100 +0800">
+		<title lang="zh">青岛新闻</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219080100 +0800" stop="20261219081500 +0800">
+		<title lang="zh">早间气象</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219081500 +0800" stop="20261219090000 +0800">
+		<title lang="zh">手术现场直击</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219090000 +0800" stop="20261219111900 +0800">
+		<title lang="zh">2026年度三民活动述职报告会第一场</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219111900 +0800" stop="20261219113800 +0800">
+		<title lang="zh">深蓝视界</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219113800 +0800" stop="20261219120000 +0800">
+		<title lang="zh">文创之岛</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219120000 +0800" stop="20261219122000 +0800">
+		<title lang="zh">青岛新闻</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219122000 +0800" stop="20261219122600 +0800">
+		<title lang="zh">青岛海洋预报</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219122600 +0800" stop="20261219130200 +0800">
+		<title lang="zh">鲁茶的足迹03</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219130200 +0800" stop="20261219130800 +0800">
+		<title lang="zh">午间气象</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219130800 +0800" stop="20261219132900 +0800">
+		<title lang="zh">文创之岛</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219132900 +0800" stop="20261219140000 +0800">
+		<title lang="zh">中国城市报道</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219140000 +0800" stop="20261219161500 +0800">
+		<title lang="zh">2026年度三民活动述职报告会第二场</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219161500 +0800" stop="20261219171000 +0800">
+		<title lang="zh">育儿帮</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219171000 +0800" stop="20261219173000 +0800">
+		<title lang="zh">劳动者</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219173000 +0800" stop="20261219174500 +0800">
+		<title lang="zh">解码健康</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219174500 +0800" stop="20261219183000 +0800">
+		<title lang="zh">今日＋</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219183000 +0800" stop="20261219190000 +0800">
+		<title lang="zh">转播山东新闻联播</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219190000 +0800" stop="20261219193200 +0800">
+		<title lang="zh">转播中央台新闻联播</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219193200 +0800" stop="20261219195600 +0800">
+		<title lang="zh">青岛新闻</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219195600 +0800" stop="20261219204900 +0800">
+		<title lang="zh">天气预报1</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219204900 +0800" stop="20261219213800 +0800">
+		<title lang="zh">护宝寻踪01</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219213800 +0800" stop="20261219222300 +0800">
+		<title lang="zh">晚间新闻</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219222300 +0800" stop="20261219222800 +0800">
+		<title lang="zh">天气预报2</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219222800 +0800" stop="20261219231500 +0800">
+		<title lang="zh">东北抗日联军37</title>
+	</programme>
+	<programme channel="青岛tv1" start="20261219231500 +0800" stop="20261219235900 +0800">
+		<title lang="zh">东北抗日联军38</title>
+	</programme>
+	<channel id="青岛tv2">
+		<display-name lang="zh">青岛TV2</display-name>
+	</channel>
+	<programme channel="青岛tv2" start="20261219000000 +0800" stop="20261219062200 +0800">
+		<title lang="zh">生活快线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219062200 +0800" stop="20261219064700 +0800">
+		<title lang="zh">生活快线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219064700 +0800" stop="20261219072700 +0800">
+		<title lang="zh">生活快线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219072700 +0800" stop="20261219074800 +0800">
+		<title lang="zh">生活在线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219074800 +0800" stop="20261219080400 +0800">
+		<title lang="zh">生活在线中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219080400 +0800" stop="20261219084800 +0800">
+		<title lang="zh">生活在线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219084800 +0800" stop="20261219085200 +0800">
+		<title lang="zh">早间气象</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219085200 +0800" stop="20261219090900 +0800">
+		<title lang="zh">一起旅行吧</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219090900 +0800" stop="20261219093400 +0800">
+		<title lang="zh">生活天天秀上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219093400 +0800" stop="20261219100200 +0800">
+		<title lang="zh">生活天天秀中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219100200 +0800" stop="20261219104200 +0800">
+		<title lang="zh">生活天天秀下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219104200 +0800" stop="20261219105700 +0800">
+		<title lang="zh">最强医声</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219105700 +0800" stop="20261219112900 +0800">
+		<title lang="zh">第一健康</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219112900 +0800" stop="20261219115600 +0800">
+		<title lang="zh">生活快线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219115600 +0800" stop="20261219123700 +0800">
+		<title lang="zh">生活快线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219123700 +0800" stop="20261219124800 +0800">
+		<title lang="zh">生活在线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219124800 +0800" stop="20261219130400 +0800">
+		<title lang="zh">生活在线中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219130400 +0800" stop="20261219132400 +0800">
+		<title lang="zh">生活在线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219132400 +0800" stop="20261219133300 +0800">
+		<title lang="zh">午间气象</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219133300 +0800" stop="20261219134800 +0800">
+		<title lang="zh">生活天天秀上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219134800 +0800" stop="20261219143600 +0800">
+		<title lang="zh">生活天天秀中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219143600 +0800" stop="20261219145300 +0800">
+		<title lang="zh">生活天天秀</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219145300 +0800" stop="20261219153300 +0800">
+		<title lang="zh">生活快线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219153300 +0800" stop="20261219155100 +0800">
+		<title lang="zh">生活快线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219155100 +0800" stop="20261219164100 +0800">
+		<title lang="zh">神探狄仁杰08</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219164100 +0800" stop="20261219174400 +0800">
+		<title lang="zh">神探狄仁杰09</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219174400 +0800" stop="20261219180500 +0800">
+		<title lang="zh">一起旅行吧</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219180500 +0800" stop="20261219183500 +0800">
+		<title lang="zh">生活快线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219183500 +0800" stop="20261219185600 +0800">
+		<title lang="zh">生活快线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219185600 +0800" stop="20261219185900 +0800">
+		<title lang="zh">（二）天气预报上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219185900 +0800" stop="20261219190200 +0800">
+		<title lang="zh">（二）天气预报下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219190200 +0800" stop="20261219192000 +0800">
+		<title lang="zh">生活天天秀上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219192000 +0800" stop="20261219193800 +0800">
+		<title lang="zh">生活天天秀中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219193800 +0800" stop="20261219195300 +0800">
+		<title lang="zh">生活天天秀下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219195300 +0800" stop="20261219200600 +0800">
+		<title lang="zh">生活在线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219200600 +0800" stop="20261219202300 +0800">
+		<title lang="zh">生活在线中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219202300 +0800" stop="20261219203900 +0800">
+		<title lang="zh">生活在线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219203900 +0800" stop="20261219212500 +0800">
+		<title lang="zh">神探狄仁杰10</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219212500 +0800" stop="20261219212600 +0800">
+		<title lang="zh">（二）天气预报上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219212600 +0800" stop="20261219212800 +0800">
+		<title lang="zh">（二）天气预报下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219212800 +0800" stop="20261219221800 +0800">
+		<title lang="zh">神探狄仁杰11</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219221800 +0800" stop="20261219222800 +0800">
+		<title lang="zh">生活在线上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219222800 +0800" stop="20261219224300 +0800">
+		<title lang="zh">生活在线中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219224300 +0800" stop="20261219230400 +0800">
+		<title lang="zh">生活在线下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219230400 +0800" stop="20261219231900 +0800">
+		<title lang="zh">生活天天秀上</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219231900 +0800" stop="20261219233400 +0800">
+		<title lang="zh">生活天天秀中</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219233400 +0800" stop="20261219234500 +0800">
+		<title lang="zh">生活天天秀下</title>
+	</programme>
+	<programme channel="青岛tv2" start="20261219234500 +0800" stop="20261219235900 +0800">
+		<title lang="zh">生活快线上</title>
+	</programme>
+	<channel id="青岛tv3">
+		<display-name lang="zh">青岛TV3</display-name>
+	</channel>
+	<programme channel="青岛tv3" start="20261219000000 +0800" stop="20261219062100 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2026</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219062100 +0800" stop="20261219070800 +0800">
+		<title lang="zh">江河之上34</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219070800 +0800" stop="20261219080100 +0800">
+		<title lang="zh">父亲的草原母亲的河01</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219080100 +0800" stop="20261219080800 +0800">
+		<title lang="zh">早间气象3分钟</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219080800 +0800" stop="20261219083400 +0800">
+		<title lang="zh">美好生活29</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219083400 +0800" stop="20261219105400 +0800">
+		<title lang="zh">美好生活30</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219105400 +0800" stop="20261219113500 +0800">
+		<title lang="zh">闯关东14</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219113500 +0800" stop="20261219120100 +0800">
+		<title lang="zh">闯关东15</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219120100 +0800" stop="20261219135300 +0800">
+		<title lang="zh">闯关东16</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219135300 +0800" stop="20261219135800 +0800">
+		<title lang="zh">午间气象3分钟</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219135800 +0800" stop="20261219143500 +0800">
+		<title lang="zh">江河日上26</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219143500 +0800" stop="20261219150100 +0800">
+		<title lang="zh">江河日上27</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219150100 +0800" stop="20261219154000 +0800">
+		<title lang="zh">江河日上28</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219154000 +0800" stop="20261219173900 +0800">
+		<title lang="zh">江河日上29</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219173900 +0800" stop="20261219180500 +0800">
+		<title lang="zh">丁宝桢22</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219180500 +0800" stop="20261219183200 +0800">
+		<title lang="zh">丁宝桢23</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219183200 +0800" stop="20261219193600 +0800">
+		<title lang="zh">丁宝桢24</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219193600 +0800" stop="20261219194300 +0800">
+		<title lang="zh">（三）天气预报上</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219194300 +0800" stop="20261219203100 +0800">
+		<title lang="zh">多大点事儿06</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219203100 +0800" stop="20261219211900 +0800">
+		<title lang="zh">多大点事儿07</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219211900 +0800" stop="20261219212500 +0800">
+		<title lang="zh">（三）天气预报上</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219212500 +0800" stop="20261219232600 +0800">
+		<title lang="zh">2026-2027赛季德甲联赛第三轮  霍芬海姆VS斯图加特</title>
+	</programme>
+	<programme channel="青岛tv3" start="20261219232600 +0800" stop="20261219235900 +0800">
+		<title lang="zh">父亲的草原母亲的河02</title>
+	</programme>
+	<channel id="青岛tv4">
+		<display-name lang="zh">青岛TV4</display-name>
+	</channel>
+	<programme channel="青岛tv4" start="20261219000000 +0800" stop="20261219055300 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219055300 +0800" stop="20261219060300 +0800">
+		<title lang="zh">棋牌放大镜</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219060300 +0800" stop="20261219070400 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219070400 +0800" stop="20261219073800 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219073800 +0800" stop="20261219080000 +0800">
+		<title lang="zh">做客中医馆</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219080000 +0800" stop="20261219083400 +0800">
+		<title lang="zh">太极与养生</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219083400 +0800" stop="20261219083700 +0800">
+		<title lang="zh">早间气象</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219083700 +0800" stop="20261219093000 +0800">
+		<title lang="zh">棋牌英雄传之智斗地主2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219093000 +0800" stop="20261219100000 +0800">
+		<title lang="zh">广电老年大学</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219100000 +0800" stop="20261219104600 +0800">
+		<title lang="zh">曲苑春秋</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219104600 +0800" stop="20261219113100 +0800">
+		<title lang="zh">承欢记15</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219113100 +0800" stop="20261219121800 +0800">
+		<title lang="zh">承欢记16</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219121800 +0800" stop="20261219130000 +0800">
+		<title lang="zh">午间气象</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219130000 +0800" stop="20261219134600 +0800">
+		<title lang="zh">棋牌英雄传之智斗地主2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219134600 +0800" stop="20261219140100 +0800">
+		<title lang="zh">棋牌放大镜</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219140100 +0800" stop="20261219153000 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219153000 +0800" stop="20261219160300 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219160300 +0800" stop="20261219163000 +0800">
+		<title lang="zh">做客中医馆</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219163000 +0800" stop="20261219172500 +0800">
+		<title lang="zh">广电老年大学</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219172500 +0800" stop="20261219181200 +0800">
+		<title lang="zh">时光正好12</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219181200 +0800" stop="20261219190000 +0800">
+		<title lang="zh">时光正好13</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219190000 +0800" stop="20261219193600 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219193600 +0800" stop="20261219200000 +0800">
+		<title lang="zh">健康直通车</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219200000 +0800" stop="20261219204300 +0800">
+		<title lang="zh">棋牌英雄传之智斗地主2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219204300 +0800" stop="20261219205400 +0800">
+		<title lang="zh">棋牌放大镜</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219205400 +0800" stop="20261219215700 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219215700 +0800" stop="20261219215900 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219215900 +0800" stop="20261219223300 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219223300 +0800" stop="20261219231300 +0800">
+		<title lang="zh">棋牌英雄传之智斗地主2026</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219231300 +0800" stop="20261219232300 +0800">
+		<title lang="zh">棋牌放大镜</title>
+	</programme>
+	<programme channel="青岛tv4" start="20261219232300 +0800" stop="20261219235900 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2026</title>
+	</programme>
+	<channel id="青岛tv5">
+		<display-name lang="zh">青岛TV5</display-name>
+	</channel>
+	<programme channel="青岛tv5" start="20261219000000 +0800" stop="20261219060500 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2025</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219060500 +0800" stop="20261219062500 +0800">
+		<title lang="zh">生活天天秀上</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219062500 +0800" stop="20261219064500 +0800">
+		<title lang="zh">生活天天秀中</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219064500 +0800" stop="20261219072400 +0800">
+		<title lang="zh">生活天天秀下</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219072400 +0800" stop="20261219075400 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219075400 +0800" stop="20261219081800 +0800">
+		<title lang="zh">新财经</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219081800 +0800" stop="20261219083300 +0800">
+		<title lang="zh">财经面对面</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219083300 +0800" stop="20261219083600 +0800">
+		<title lang="zh">早间气象</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219083600 +0800" stop="20261219085400 +0800">
+		<title lang="zh">文创之岛</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219085400 +0800" stop="20261219093600 +0800">
+		<title lang="zh">棋牌英雄传之智斗地主2025</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219093600 +0800" stop="20261219113300 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2025</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219113300 +0800" stop="20261219114800 +0800">
+		<title lang="zh">一起旅行吧</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219114800 +0800" stop="20261219121900 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219121900 +0800" stop="20261219135900 +0800">
+		<title lang="zh">午间气象</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219135900 +0800" stop="20261219141900 +0800">
+		<title lang="zh">生活天天秀上</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219141900 +0800" stop="20261219143900 +0800">
+		<title lang="zh">生活天天秀中</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219143900 +0800" stop="20261219145800 +0800">
+		<title lang="zh">生活天天秀下</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219145800 +0800" stop="20261219151800 +0800">
+		<title lang="zh">新财经</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219151800 +0800" stop="20261219153600 +0800">
+		<title lang="zh">财经面对面</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219153600 +0800" stop="20261219164200 +0800">
+		<title lang="zh">棋牌英雄传之智斗地主2025</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219164200 +0800" stop="20261219185700 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2025</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219185700 +0800" stop="20261219191200 +0800">
+		<title lang="zh">文创之岛</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219191200 +0800" stop="20261219191400 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219191400 +0800" stop="20261219194500 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219194500 +0800" stop="20261219200500 +0800">
+		<title lang="zh">生活天天秀上</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219200500 +0800" stop="20261219202500 +0800">
+		<title lang="zh">生活天天秀中</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219202500 +0800" stop="20261219204500 +0800">
+		<title lang="zh">生活天天秀下</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219204500 +0800" stop="20261219210000 +0800">
+		<title lang="zh">文创之岛</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219210000 +0800" stop="20261219210300 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219210300 +0800" stop="20261219213300 +0800">
+		<title lang="zh">生活有伴</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219213300 +0800" stop="20261219214900 +0800">
+		<title lang="zh">一起旅行吧</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219214900 +0800" stop="20261219221000 +0800">
+		<title lang="zh">新财经</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219221000 +0800" stop="20261219221200 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219221200 +0800" stop="20261219225200 +0800">
+		<title lang="zh">棋牌英雄传之智斗地主2025</title>
+	</programme>
+	<programme channel="青岛tv5" start="20261219225200 +0800" stop="20261219235900 +0800">
+		<title lang="zh">棋牌英雄传之够级英雄2025</title>
+	</programme>
+	<channel id="青岛tv6">
+		<display-name lang="zh">青岛TV6</display-name>
+	</channel>
+	<programme channel="青岛tv6" start="20261219000000 +0800" stop="20261219070600 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219070600 +0800" stop="20261219073700 +0800">
+		<title lang="zh">校长说</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219073700 +0800" stop="20261219080000 +0800">
+		<title lang="zh">小白帆大舞台</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219080000 +0800" stop="20261219081500 +0800">
+		<title lang="zh">汉字解密</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219081500 +0800" stop="20261219084600 +0800">
+		<title lang="zh">名师导学</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219084600 +0800" stop="20261219091600 +0800">
+		<title lang="zh">名师导学</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219091600 +0800" stop="20261219094600 +0800">
+		<title lang="zh">名师导学</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219094600 +0800" stop="20261219101800 +0800">
+		<title lang="zh">名师导学</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219101800 +0800" stop="20261219105100 +0800">
+		<title lang="zh">名师导学</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219105100 +0800" stop="20261219112100 +0800">
+		<title lang="zh">名师导学</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219112100 +0800" stop="20261219120000 +0800">
+		<title lang="zh">名师导学</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219120000 +0800" stop="20261219124300 +0800">
+		<title lang="zh">哈尔滨一九四四29</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219124300 +0800" stop="20261219132600 +0800">
+		<title lang="zh">哈尔滨一九四四30</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219132600 +0800" stop="20261219140900 +0800">
+		<title lang="zh">哈尔滨一九四四31</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219140900 +0800" stop="20261219145200 +0800">
+		<title lang="zh">哈尔滨一九四四32</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219145200 +0800" stop="20261219153800 +0800">
+		<title lang="zh">哈尔滨一九四四33</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219153800 +0800" stop="20261219160100 +0800">
+		<title lang="zh">小白帆大舞台</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219160100 +0800" stop="20261219163100 +0800">
+		<title lang="zh">鲁茶的足迹04</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219163100 +0800" stop="20261219173500 +0800">
+		<title lang="zh">鲁茶的足迹05</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219173500 +0800" stop="20261219174800 +0800">
+		<title lang="zh">小白帆乐园（一）</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219174800 +0800" stop="20261219180000 +0800">
+		<title lang="zh">小白帆乐园（二）</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219180000 +0800" stop="20261219182000 +0800">
+		<title lang="zh">小白帆大舞台</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219182000 +0800" stop="20261219190000 +0800">
+		<title lang="zh">小白帆乐园（三）</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219190000 +0800" stop="20261219194000 +0800">
+		<title lang="zh">爱润成长教子有方</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219194000 +0800" stop="20261219195900 +0800">
+		<title lang="zh">汉字解密</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219195900 +0800" stop="20261219203000 +0800">
+		<title lang="zh">正是少年读书时</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219203000 +0800" stop="20261219205900 +0800">
+		<title lang="zh">直通高考</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219205900 +0800" stop="20261219215400 +0800">
+		<title lang="zh">哈尔滨一九四四35</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219215400 +0800" stop="20261219222000 +0800">
+		<title lang="zh">小白帆大舞台</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219222000 +0800" stop="20261219230700 +0800">
+		<title lang="zh">家庭教育之声</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219230700 +0800" stop="20261219233800 +0800">
+		<title lang="zh">筑梦百年10</title>
+	</programme>
+	<programme channel="青岛tv6" start="20261219233800 +0800" stop="20261219235900 +0800">
+		<title lang="zh">天气预报</title>
+	</programme>
 	<channel id="青海卫视">
 		<display-name lang="zh">青海卫视</display-name>
 	</channel>
@@ -46902,6 +48021,42 @@
 	<programme channel="龙岩综合" start="20261219231500 +0800" stop="20261219235900 +0800">
 		<title lang="zh">午夜影剧院</title>
 	</programme>
+	<channel id="龙祥时代">
+		<display-name lang="zh">龙祥时代</display-name>
+	</channel>
+	<programme channel="龙祥时代" start="20261219015000 +0800" stop="20261219034000 +0800">
+		<title lang="zh">滿清十大酷刑</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219034000 +0800" stop="20261219052500 +0800">
+		<title lang="zh">我們倆</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219052500 +0800" stop="20261219073000 +0800">
+		<title lang="zh">古惑女之決戰江湖</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219073000 +0800" stop="20261219093500 +0800">
+		<title lang="zh">超級學校霸王</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219093500 +0800" stop="20261219115000 +0800">
+		<title lang="zh">彎道鬼情人（雙語）</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219115000 +0800" stop="20261219140500 +0800">
+		<title lang="zh">雙子神偷</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219140500 +0800" stop="20261219162500 +0800">
+		<title lang="zh">三人賊世界（雙語）</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219162500 +0800" stop="20261219183500 +0800">
+		<title lang="zh">神龍賭聖之旗開得勝</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219183500 +0800" stop="20261219210000 +0800">
+		<title lang="zh">神探蒲松齡</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219210000 +0800" stop="20261219234000 +0800">
+		<title lang="zh">全面進化</title>
+	</programme>
+	<programme channel="龙祥时代" start="20261219234000 +0800" stop="20261219235900 +0800">
+		<title lang="zh">洩密者們（雙語）</title>
+	</programme>
 	<channel id="newtv超级综艺">
 		<display-name lang="zh">NEWTV超级综艺</display-name>
 	</channel>
@@ -46914,6 +48069,15 @@
 	<programme channel="newtv超级综艺" start="20261219015100 +0800" stop="20261219023500 +0800">
 		<title lang="zh">25_四喜</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261219023500 +0800" stop="20261219031900 +0800">
+		<title lang="zh">26_四喜</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261219031900 +0800" stop="20261219043600 +0800">
+		<title lang="zh">星光大道</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261219043600 +0800" stop="20261219071700 +0800">
+		<title lang="zh">影视留声机</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -46923,11 +48087,32 @@
 	<programme channel="newtv超级体育" start="20261219010600 +0800" stop="20261219023600 +0800">
 		<title lang="zh">国际足球赛场-26-27赛季英超联赛第13轮 曼城—利兹联</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261219023600 +0800" stop="20261219040000 +0800">
+		<title lang="zh">实况录像-2026/2027赛季中国男子篮球职业联赛 第13轮 北京首钢—福建晋江文旅</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219040000 +0800" stop="20261219053000 +0800">
+		<title lang="zh">实况录像-2026年世界田联钻石联赛 多哈站</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219053000 +0800" stop="20261219060000 +0800">
+		<title lang="zh">实况录像-2026年射箭世界杯 中国站 3</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261219060000 +0800" stop="20261219063000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
 	<programme channel="newtv超级电影" start="20261219010200 +0800" stop="20261219022700 +0800">
 		<title lang="zh">飞鱼服</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261219022700 +0800" stop="20261219035600 +0800">
+		<title lang="zh">高考那年遇见你</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261219035600 +0800" stop="20261219052300 +0800">
+		<title lang="zh">圆环行动</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261219052300 +0800" stop="20261219065700 +0800">
+		<title lang="zh">东邪西毒：终极版</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -46937,6 +48122,24 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261219014000 +0800" stop="20261219022600 +0800">
 		<title lang="zh">19_铁道风云</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219022600 +0800" stop="20261219031100 +0800">
+		<title lang="zh">20_铁道风云</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219031100 +0800" stop="20261219035700 +0800">
+		<title lang="zh">21_铁道风云</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219035700 +0800" stop="20261219043800 +0800">
+		<title lang="zh">04_什刹海</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219043800 +0800" stop="20261219052000 +0800">
+		<title lang="zh">05_什刹海</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219052000 +0800" stop="20261219060100 +0800">
+		<title lang="zh">06_什刹海</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261219060100 +0800" stop="20261219064300 +0800">
+		<title lang="zh">07_什刹海</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -47494,6 +48697,27 @@
 		<title lang="zh">14_画眉</title>
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261219015000 +0800" stop="20261219022000 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219022000 +0800" stop="20261219030600 +0800">
+		<title lang="zh">15_画眉</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219030600 +0800" stop="20261219033600 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219033600 +0800" stop="20261219042100 +0800">
+		<title lang="zh">16_画眉</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219042100 +0800" stop="20261219045100 +0800">
+		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219045100 +0800" stop="20261219053700 +0800">
+		<title lang="zh">17_画眉</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219053700 +0800" stop="20261219062100 +0800">
+		<title lang="zh">16_血刃</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261219062100 +0800" stop="20261219065100 +0800">
 		<title lang="zh">珍膳私享特膳粉11期</title>
 	</programme>
 	<channel id="newtv精品体育">
